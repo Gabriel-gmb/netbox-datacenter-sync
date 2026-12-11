@@ -1,0 +1,47 @@
+# Inventário complementar da coleta (opcional). Copie para alvos.toml e ajuste.
+#
+# Por padrão o coletar.py lê os alvos do próprio NetBox: todo dispositivo do site com plataforma
+# Huawei VRP, RouterOS ou Proxmox VE e com IP de gerência (Primary IPv4 ou OOB IP).
+# Use este arquivo para:
+#   - informar o IP de gerência de quem ainda não tem IP no NetBox;
+#   - trocar o método de um equipamento (ssh ou snmp);
+#   - ignorar um equipamento;
+#   - dizer qual porta do NetBox corresponde a cada nome real de porta (quando não casar sozinho).
+# Nenhuma senha vai aqui: credenciais ficam só no .env.
+
+[padrao]
+# Método para os switches: "ssh" (mais completo, traz VLANs por porta) ou "snmp"
+metodo_switch = "ssh"
+
+# Exemplo de switch MikroTik (os nomes abaixo são os dados de teste em testes/dados/coleta)
+[[alvo]]
+nome = "SW-Teste01"          # nome do dispositivo no NetBox
+tipo = "mikrotik"            # huawei | mikrotik | proxmox
+ip = "10.30.0.11"            # IP de gerência
+
+  # nome real da porta = nome da porta no NetBox (só quando a equivalência automática não basta)
+  [alvo.interfaces]
+  "sfp-sfpplus1" = "SFP+ 1"
+
+[[alvo]]
+nome = "SW-Teste02"
+tipo = "mikrotik"
+ip = "10.30.0.12"
+
+[[alvo]]
+nome = "SW-Huawei01"
+tipo = "huawei"
+ip = "10.30.0.21"
+# metodo = "snmp"            # descomente para coletar este por SNMP
+
+# Proxmox: basta um nó com IP. A API do cluster devolve todos os nós e todas as VMs.
+# Se preferir, defina PROXMOX_URL no .env (ex.: https://10.30.0.101:8006) e deixe sem IP aqui.
+[[alvo]]
+nome = "pve01"
+tipo = "proxmox"
+ip = "10.30.0.101"
+
+# Para pular um equipamento que está no NetBox:
+# [[alvo]]
+# nome = "SW-Campus01"
+# ignorar = true

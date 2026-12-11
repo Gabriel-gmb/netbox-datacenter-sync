@@ -1,0 +1,10 @@
+# /etc/systemd/system/netbox-sync.timer
+[Unit]
+Description=Roda a sincronização do NetBox todo dia às 06:00
+
+[Timer]
+OnCalendar=*-*-* 06:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

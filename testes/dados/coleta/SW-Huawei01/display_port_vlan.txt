@@ -1,0 +1,6 @@
+Port                    Link Type    PVID  Trunk VLAN List
+-------------------------------------------------------------------------------
+Eth-Trunk1              trunk        1     1 60 100 200-202
+GigabitEthernet0/0/1    access       60    -
+GigabitEthernet0/0/2    access       1     -
+XGigabitEthernet0/0/3   trunk        1     1-4094

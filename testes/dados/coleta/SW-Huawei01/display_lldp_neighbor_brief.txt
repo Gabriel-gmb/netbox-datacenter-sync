@@ -1,0 +1,3 @@
+Local Intf       Neighbor Dev             Neighbor Intf             Exptime(s)
+XGE0/0/1         SW-Teste01               sfp-sfpplus3              118
+GE0/0/1          estacao-ti               eth0                      95

@@ -1,0 +1,6 @@
+{
+  "name": "dns01",
+  "agent": "1",
+  "cores": 2,
+  "net0": "virtio=BC:24:11:AA:00:01,bridge=vmbr1,tag=100,firewall=1"
+}

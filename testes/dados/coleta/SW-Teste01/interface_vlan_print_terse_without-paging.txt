@@ -1,0 +1,1 @@
+ 0  R  name=vlan60-gerencia mtu=1500 arp=enabled vlan-id=60 interface=bridge

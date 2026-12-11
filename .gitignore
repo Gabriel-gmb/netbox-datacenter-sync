@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+relatorio*.md
+modelo*.json
+logs/
+alvos.toml
+coleta*.json
+respostas/

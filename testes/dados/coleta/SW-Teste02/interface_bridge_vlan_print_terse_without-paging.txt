@@ -1,0 +1,1 @@
+ 0  bridge=bridge vlan-ids=60,100 tagged=sfp-sfpplus2

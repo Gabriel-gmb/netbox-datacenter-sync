@@ -1,0 +1,4 @@
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 5.170 (S5735 V200R022C00SPC500)
+Copyright (C) 2000-2023 HUAWEI TECH Co., Ltd.
+HUAWEI S5735-L24T4X-A1 Routing Switch uptime is 12 days, 3 hours, 41 minutes

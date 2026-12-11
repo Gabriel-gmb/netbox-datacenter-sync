@@ -1,0 +1,1 @@
+ 0  interface=sfp-sfpplus2,bridge identity=SW-Teste01 interface-name=sfp-sfpplus2 discovered-by=lldp

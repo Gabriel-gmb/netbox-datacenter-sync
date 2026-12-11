@@ -1,0 +1,22 @@
+The total number of vlans is : 6
+--------------------------------------------------------------------------------
+U: Up;         D: Down;         TG: Tagged;         UT: Untagged;
+MP: Vlan-mapping;               ST: Vlan-stacking;
+#: ProtocolTransparent-vlan;    *: Management-vlan;
+--------------------------------------------------------------------------------
+
+VID  Type    Ports
+--------------------------------------------------------------------------------
+1    common  UT:GE0/0/2(D)      Eth-Trunk1(U)
+60   common  UT:GE0/0/1(U)
+             TG:Eth-Trunk1(U)
+100  common  TG:Eth-Trunk1(U)
+
+VID  Status  Property      MAC-LRN Statistics Description
+--------------------------------------------------------------------------------
+1    enable  default       enable  disable    VLAN 0001
+60   enable  default       enable  disable    Gerencia
+100  enable  default       enable  disable    Producao
+200  enable  default       enable  disable    VLAN 0200
+201  enable  default       enable  disable    VLAN 0201
+202  enable  default       enable  disable    VLAN 0202

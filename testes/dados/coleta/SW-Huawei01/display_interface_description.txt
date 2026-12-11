@@ -1,0 +1,16 @@
+PHY: Physical
+*down: administratively down
+(l): loopback
+(s): spoofing
+(b): BFD down
+(e): ETHOAM down
+(d): Dampening Suppressed
+Interface                     PHY     Protocol Description
+Eth-Trunk1                    up      up       Uplink SW-Core01
+XGE0/0/1                      up      up       Uplink SW-Core01 perna 1
+XGE0/0/2                      up      up       Uplink SW-Core01 perna 2
+GE0/0/1                       up      up       Estacao de gerencia
+GE0/0/2                       *down   down
+MEth0/0/1                     down    down
+Vlanif60                      up      up       Gerencia
+XGE0/0/3                      down    down

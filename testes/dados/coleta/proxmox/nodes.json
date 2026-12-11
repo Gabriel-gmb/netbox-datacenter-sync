@@ -1,0 +1,10 @@
+[
+  {
+    "node": "pve01",
+    "status": "online"
+  },
+  {
+    "node": "pve02",
+    "status": "offline"
+  }
+]

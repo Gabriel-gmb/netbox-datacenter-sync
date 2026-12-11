@@ -1,0 +1,7 @@
+ 0  R  name=ether1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1592 max-l2mtu=10218 mac-address=48:A9:8A:10:00:01
+ 1  RS ;;; pve01 prod1
+       name=sfp-sfpplus1 default-name=sfp-sfpplus1 type=ether mtu=9000 actual-mtu=9000 l2mtu=9092 mac-address=48:A9:8A:10:00:02
+ 2  RS name=sfp-sfpplus2 default-name=sfp-sfpplus2 type=ether mtu=9000 actual-mtu=9000 mac-address=48:A9:8A:10:00:03 comment=ISL SW-Teste02
+ 3  X  name=sfp-sfpplus3 default-name=sfp-sfpplus3 type=ether mtu=1500 mac-address=48:A9:8A:10:00:04
+ 4  R  name=bridge type=bridge mtu=auto actual-mtu=1500 mac-address=48:A9:8A:10:00:01
+ 5  R  name=vlan60-gerencia type=vlan mtu=1500 actual-mtu=1500 mac-address=48:A9:8A:10:00:01

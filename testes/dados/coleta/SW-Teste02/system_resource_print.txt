@@ -1,0 +1,2 @@
+  version: 7.16.1 (stable)
+  board-name: CRS317-1G-16S+

@@ -1,0 +1,31 @@
+[
+  {
+    "vmid": 100,
+    "name": "dns01",
+    "node": "pve01",
+    "type": "qemu",
+    "status": "running",
+    "maxcpu": 2,
+    "maxmem": 4294967296,
+    "maxdisk": 34359738368,
+    "template": 0
+  },
+  {
+    "vmid": 101,
+    "name": "web-01",
+    "node": "pve01",
+    "type": "lxc",
+    "status": "stopped",
+    "maxcpu": 1,
+    "maxmem": 1073741824,
+    "maxdisk": 8589934592
+  },
+  {
+    "vmid": 9000,
+    "name": "modelo-debian",
+    "node": "pve01",
+    "type": "qemu",
+    "status": "stopped",
+    "template": 1
+  }
+]

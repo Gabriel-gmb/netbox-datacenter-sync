@@ -1,0 +1,10 @@
+# /etc/systemd/system/netbox-sync.service
+[Unit]
+Description=Sincroniza o NetBox com o repositório documentacao_datacenter
+After=network-online.target netbox.service
+
+[Service]
+Type=oneshot
+User=usuario
+WorkingDirectory=/home/usuario/netbox-datacenter-sync
+ExecStart=/home/usuario/automacao-netbox/venv/bin/python sincronizar.py --git-pull --aplicar --relatorio /home/usuario/netbox-datacenter-sync/logs/relatorio-ultimo.md

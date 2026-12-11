@@ -1,0 +1,2 @@
+ 0  RS name=sfp-sfpplus2 default-name=sfp-sfpplus2 type=ether mtu=9000 mac-address=48:A9:8A:20:00:03
+ 1  R  name=bridge type=bridge mtu=auto mac-address=48:A9:8A:20:00:01

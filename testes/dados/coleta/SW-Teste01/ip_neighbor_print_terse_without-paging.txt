@@ -1,0 +1,2 @@
+ 0  interface=sfp-sfpplus2,bridge address=10.30.0.12 mac-address=48:A9:8A:20:00:03 identity=SW-Teste02 platform=MikroTik version=7.16.1 interface-name=sfp-sfpplus2 system-description=MikroTik RouterOS 7.16.1 (stable) CRS317-1G-16S+ discovered-by=lldp,mndp
+ 1  interface=sfp-sfpplus1,bridge mac-address=3C:EC:EF:00:00:11 identity=pve01.exemplo.local interface-name=ens1f0 system-description=Debian GNU/Linux 12 (bookworm) discovered-by=lldp

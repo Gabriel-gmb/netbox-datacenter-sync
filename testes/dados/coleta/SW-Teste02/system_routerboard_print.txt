@@ -1,0 +1,2 @@
+  model: CRS317-1G-16S+
+  serial-number: HD0456FGHIJ

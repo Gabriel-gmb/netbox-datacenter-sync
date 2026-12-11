@@ -1,0 +1,5 @@
+       routerboard: yes
+             model: CRS317-1G-16S+
+     serial-number: HD0123ABCDE
+     firmware-type: dx3230L
+  current-firmware: 7.16.1

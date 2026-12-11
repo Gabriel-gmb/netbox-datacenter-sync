@@ -1,0 +1,48 @@
+[
+  {
+    "iface": "eno1",
+    "type": "eth",
+    "active": 1,
+    "method": "manual"
+  },
+  {
+    "iface": "ens1f0",
+    "type": "eth",
+    "active": 1,
+    "method": "manual",
+    "mtu": "9000"
+  },
+  {
+    "iface": "ens1f1",
+    "type": "eth",
+    "active": 1,
+    "method": "manual",
+    "mtu": "9000"
+  },
+  {
+    "iface": "bond0",
+    "type": "bond",
+    "active": 1,
+    "slaves": "ens1f0 ens1f1",
+    "bond_mode": "802.3ad",
+    "mtu": "9000"
+  },
+  {
+    "iface": "vmbr0",
+    "type": "bridge",
+    "active": 1,
+    "bridge_ports": "eno1",
+    "cidr": "10.30.0.101/24",
+    "address": "10.30.0.101",
+    "netmask": "24",
+    "gateway": "10.30.0.1",
+    "comments": "Gerencia"
+  },
+  {
+    "iface": "vmbr1",
+    "type": "bridge",
+    "active": 1,
+    "bridge_ports": "bond0",
+    "bridge_vlan_aware": 1
+  }
+]

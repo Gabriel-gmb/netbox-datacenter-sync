@@ -1,0 +1,20 @@
+[
+  {
+    "type": "cluster",
+    "name": "pve-cluster",
+    "nodes": 2,
+    "quorate": 1
+  },
+  {
+    "type": "node",
+    "name": "pve01",
+    "online": 1,
+    "ip": "10.30.0.101"
+  },
+  {
+    "type": "node",
+    "name": "pve02",
+    "online": 0,
+    "ip": "10.30.0.102"
+  }
+]

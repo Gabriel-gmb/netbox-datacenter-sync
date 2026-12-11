@@ -1,0 +1,11 @@
+*down: administratively down
+^down: standby
+(l): loopback
+(s): spoofing
+(E): E-Trunk down
+The number of interface that is UP in Physical is 3
+The number of interface that is DOWN in Physical is 2
+Interface                         IP Address/Mask      Physical   Protocol
+MEth0/0/1                         unassigned           down       down
+NULL0                             unassigned           up         up(s)
+Vlanif60                          10.30.0.21/24        up         up

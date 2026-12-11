@@ -1,0 +1,3 @@
+ 0     bridge=bridge vlan-ids=60 tagged=bridge,sfp-sfpplus2 untagged=ether1 current-tagged=bridge,sfp-sfpplus2 current-untagged=ether1
+ 1     bridge=bridge vlan-ids=100 tagged=sfp-sfpplus1,sfp-sfpplus2 untagged="" current-tagged=sfp-sfpplus1,sfp-sfpplus2
+ 2  D  bridge=bridge vlan-ids=1 current-untagged=bridge,sfp-sfpplus1,sfp-sfpplus2

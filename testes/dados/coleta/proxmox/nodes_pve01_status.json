@@ -1,0 +1,10 @@
+{
+  "pveversion": "pve-manager/8.3.2/3e76eec21c4a14a7",
+  "cpuinfo": {
+    "model": "Intel Xeon E7-4830 v4",
+    "cpus": 112
+  },
+  "memory": {
+    "total": 540000000000
+  }
+}

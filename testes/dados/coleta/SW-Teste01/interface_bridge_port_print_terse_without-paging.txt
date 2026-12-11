@@ -1,0 +1,3 @@
+ 0     interface=ether1 bridge=bridge pvid=60 frame-types=admit-only-untagged-and-priority-tagged
+ 1     interface=sfp-sfpplus1 bridge=bridge pvid=1 frame-types=admit-all
+ 2     interface=sfp-sfpplus2 bridge=bridge pvid=1 frame-types=admit-all

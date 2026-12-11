@@ -1,0 +1,5 @@
+                   uptime: 3w2d4h10m
+                  version: 7.16.1 (stable)
+               build-time: 2024-10-10 14:03:32
+               board-name: CRS317-1G-16S+
+                 platform: MikroTik
